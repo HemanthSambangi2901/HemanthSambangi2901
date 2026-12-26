@@ -94,7 +94,7 @@ I'm **Hemanth Sambangi**, a **Software Engineer at UnifyApps** and a **B.Tech Co
 
 ![Streak](https://streak-stats.demolab.com?user=HemanthSambangi2901&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=HemanthSambangi2901&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=HemanthSambangi2901&theme=tokyonight)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HemanthSambangi2901/HemanthSambangi2901/output/github-snake-dark.svg" />
