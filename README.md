@@ -14,9 +14,9 @@
 
 I'm **Hemanth Sambangi**, a **Software Engineer at UnifyApps** and a **B.Tech Computer Science graduate** (Gayatri Vidya Parishad College of Engineering, 2026). I work on API Manager policies and Java automation, and build full-stack web apps with the MERN stack.
 
-- 🧪 Writing test automation with **Java, Playwright and TestNG**
 - 🧩 Strong foundation in **data structures, algorithms and OOP**
 - 💬 Ask me about **Java**, **test automation** and **MERN apps**
+- 🧪 Writing test automation with **Java, Playwright and TestNG**
 - 🌐 Portfolio: [hemanth-portfolio-theta.vercel.app](https://hemanth-portfolio-theta.vercel.app/)
 - 📫 Reach me at [hemanthsambangi2901@gmail.com](mailto:hemanthsambangi2901@gmail.com)
 
