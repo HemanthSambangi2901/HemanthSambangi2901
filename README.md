@@ -54,8 +54,15 @@ I'm **Hemanth Sambangi**, a **Software Engineer at UnifyApps** and a **B.Tech Co
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white)
+
+**Core Concepts**
+
+![OOP](https://img.shields.io/badge/Object_Oriented_Programming-555555?style=for-the-badge)
+![Data Structures](https://img.shields.io/badge/Data_Structures-555555?style=for-the-badge)
+![Algorithms](https://img.shields.io/badge/Algorithms-555555?style=for-the-badge)
 
 ---
 
